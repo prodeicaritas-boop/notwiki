@@ -6996,14 +6996,6 @@
   "Stream Aggregators \u200b": [
     {
       "category": "Stream Aggregators \u200b",
-      "title": "SweetFox",
-      "url": "https://sweetfox.st/",
-      "description": "2or111flixNew- 4K / Dual Audio / External Subs / Ad-Toggle",
-      "unique_id": "3693d0a1fa2b4570d71bd38dff54c106",
-      "source_page": "https://fmhy.net/video"
-    },
-    {
-      "category": "Stream Aggregators \u200b",
       "title": "FlyStream",
       "url": "https://flystream.net/",
       "description": "2- 4K / Dual Audio / External Subs / Ad-Toggle //",
@@ -7100,10 +7092,10 @@
     },
     {
       "category": "Stream Aggregators \u200b",
-      "title": "Flixer",
-      "url": "https://flixer.gd",
-      "description": "2orHexa- 1080p / Ad-Toggle",
-      "unique_id": "61a18fc38295d136a7c7276856a097bb",
+      "title": "SweetFox",
+      "url": "https://sweetfox.st/",
+      "description": "2or111flixNew- 4K / Dual Audio / External Subs / Ad-Toggle",
+      "unique_id": "3693d0a1fa2b4570d71bd38dff54c106",
       "source_page": "https://fmhy.net/video"
     },
     {
@@ -7200,6 +7192,14 @@
       "url": "https://meowtv.ru/",
       "description": "orFlickyStream- 1080p / Dual Audio / External Subs / Ad-Toggle",
       "unique_id": "cddc9fe8986a8a9cead7f0d8ddd67be2",
+      "source_page": "https://fmhy.net/video"
+    },
+    {
+      "category": "Stream Aggregators \u200b",
+      "title": "Flixer",
+      "url": "https://flixer.gd",
+      "description": "2orHexa- 1080p / Ad-Toggle",
+      "unique_id": "61a18fc38295d136a7c7276856a097bb",
       "source_page": "https://fmhy.net/video"
     },
     {
@@ -58328,7 +58328,7 @@
       "category": "Spacecraft \u200b",
       "title": "\u2060Booster Tracker",
       "url": "https://boostertracker.com/",
-      "description": "New- SpaceX Booster & Launch Statistics",
+      "description": "SpaceX Booster & Launch Statistics",
       "unique_id": "6dbae80242fc3080470835675a6cbc5e",
       "source_page": "https://fmhy.net/educational"
     },
@@ -58544,7 +58544,7 @@
       "category": "Spacecraft \u200b",
       "title": "\u2060Booster Tracker",
       "url": "https://boostertracker.com/",
-      "description": "New- SpaceX Booster & Launch Statistics",
+      "description": "SpaceX Booster & Launch Statistics",
       "unique_id": "6dbae80242fc3080470835675a6cbc5e",
       "source_page": "https://fmhy.net/educational#educational-tools"
     },
@@ -65772,7 +65772,7 @@
       "category": "English \u200b",
       "title": "ESOL",
       "url": "https://www.esolcourses.com/",
-      "description": "orAwesome EnglishNew- English Learning Resources",
+      "description": "orAwesome English- English Learning Resources",
       "unique_id": "d46dfb75282cc4b3c8856f753c624d68",
       "source_page": "https://fmhy.net/educational"
     },
@@ -65964,7 +65964,7 @@
       "category": "English \u200b",
       "title": "ESOL",
       "url": "https://www.esolcourses.com/",
-      "description": "orAwesome EnglishNew- English Learning Resources",
+      "description": "orAwesome English- English Learning Resources",
       "unique_id": "d46dfb75282cc4b3c8856f753c624d68",
       "source_page": "https://fmhy.net/educational#educational-tools"
     },
@@ -100252,7 +100252,7 @@
       "category": "Streaming / Ph\u00e1t tr\u1ef1c tuy\u1ebfn \u200b",
       "title": "\u2060XemTV",
       "url": "https://hd1.xemtv.net/",
-      "description": "New- Live TV / 720p",
+      "description": "Live TV / 720p",
       "unique_id": "5cfb4c3c3b48eee3061e8be66766c704",
       "source_page": "https://fmhy.net/non-english"
     },
@@ -112376,7 +112376,7 @@
       "category": "Interesting \u200b",
       "title": "\u2060OpenPsychometrics",
       "url": "https://openpsychometrics.org/",
-      "description": "New- Interactive Personality Tests",
+      "description": "Interactive Personality Tests",
       "unique_id": "d4a185ae99c845cd24ef2a11e776143f",
       "source_page": "https://fmhy.net/misc"
     },
@@ -117180,7 +117180,7 @@
       "category": "Formatting / Deletion \u200b",
       "title": "RED",
       "url": "https://www.jonasjohn.de/red.htm",
-      "description": "/or+New- Remove Empty Directories",
+      "description": "/or+- Remove Empty Directories",
       "unique_id": "c4cc61395aa02dc7f31254232d49c9fe",
       "source_page": "https://fmhy.net/file-tools"
     }
@@ -117386,7 +117386,7 @@
       "category": "Online PDF Toolkits \u200b",
       "title": "\u2060FixMyPDFs",
       "url": "https://fixmypdfs.cc/",
-      "description": "New- Client-Side",
+      "description": "Client-Side",
       "unique_id": "a7114c7961c75778266dddb06a724827",
       "source_page": "https://fmhy.net/file-tools"
     },
@@ -140124,7 +140124,7 @@
       "category": "Game Specific \u200b",
       "title": "\u2060Lapwerks",
       "url": "https://lapwerks.com/",
-      "description": "New- Custom Track Sketch + Import for Assetto Corsa & BeamNG.drive",
+      "description": "Custom Track Sketch + Import for Assetto Corsa & BeamNG.drive",
       "unique_id": "2fb9785db08620612893d38ee7bc8218",
       "source_page": "https://fmhy.net/gaming-tools"
     },
